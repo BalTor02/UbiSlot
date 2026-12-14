@@ -22,7 +22,7 @@ UbiSlot is currently in **beta testing**.
 
 ## Current Version
 
-**UbiSlot `v0.4.0-beta`**
+**UbiSlot `v0.4.1-beta`**
 
 This version includes the Load feature where players can manually select the achievement file. However, UbiSlot still needs testing with more Ubisoft games and different installations. Some bugs or compatibility issues may remain.
 
